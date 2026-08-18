@@ -1,4 +1,10 @@
+
+![Banner](https://raw.githubusercontent.com/n0llp1ne/n0llp1ne/main/assets/ascii_corn.png)
+
 ## Hi there 👋
+
+
+
 
 <!--
 **n0llp1ne/n0llp1ne** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
